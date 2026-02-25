@@ -1,0 +1,11 @@
+review_id,product_id,rating,review_text
+1,1,5,"Excellent product"
+2,1,4,"Very good"
+3,2,3,"Average quality"
+4,2,5,"Loved it"
+5,3,2,"Not great"
+6,3,4,"Good value"
+7,4,5,"Highly recommended"
+8,4,3,"Okay product"
+9,5,4,"Satisfied"
+10,5,5,"Best purchase"
